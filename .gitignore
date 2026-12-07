@@ -1,0 +1,76 @@
+# --- Secrets and local configuration -------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+kaggle.json
+.kaggle/
+
+# --- Data, models and run output (never committed) ----------------------
+# Datasets, weights and raw runs live outside git (see docs/MASTER_BLUEPRINT.md §5.2).
+data/
+runs/
+models/
+*.pt
+*.pth
+*.pth.tar
+*.ckpt
+*.onnx
+*.safetensors
+*.h5
+*.tflite
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Uploaded or test images must never be committed by accident.
+uploads/
+tmp_uploads/
+
+# --- Python ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.python-version
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+.ipynb_checkpoints/
+wandb/
+mlruns/
+
+# --- Node / Next.js ------------------------------------------------------
+node_modules/
+.next/
+out/
+.vercel/
+.turbo/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.tsbuildinfo
+next-env.d.ts
+
+# --- Editors and OS -------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Claude Code local settings ------------------------------------------
+.claude/settings.local.json
