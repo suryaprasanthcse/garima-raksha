@@ -32,5 +32,9 @@ pythonpath = ["."]
 [tool.ruff]
 line-length = 100
 
+[tool.ruff.per-file-target-version]
+"orrery/cuda_probe.py" = "py311"
+"notebooks/*.ipynb" = "py311"
+
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP"]
