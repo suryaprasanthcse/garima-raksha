@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="487" height="158" preserveAspectRatio="xMinYMin meet" viewBox="0 0 487 158" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="487" height="158"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-158)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="124" width="487" height="32" rx="6" ry="6" style="stroke: rgb(81%,87%,83%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="12" y="137" style="font-family: Helvetica-Bold; font-size: 9.4px;fill: rgb(3%,34%,28%); stroke:none;" transform="translate(0,274) scale(1,-1)">STATIC HOST</text>
+			<text x="104" y="137" style="font-family: Helvetica; font-size: 10.7px;fill: rgb(7%,16%,14%); stroke:none;" transform="translate(0,274) scale(1,-1)">Delivers the app files over HTTPS</text>
+			<rect x="0" y="1" width="487" height="111" rx="6" ry="6" style="stroke: rgb(81%,87%,83%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,96%,93%); fill-rule: evenodd;"/>
+			<text x="12" y="96" style="font-family: Helvetica-Bold; font-size: 9.4px;fill: rgb(3%,34%,28%); stroke:none;" transform="translate(0,192) scale(1,-1)">IN THE BROWSER</text>
+			<rect x="12" y="33" width="144" height="51" rx="5" ry="5" style="stroke: rgb(81%,87%,83%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="20" y="67" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(7%,16%,14%); stroke:none;" transform="translate(0,134) scale(1,-1)">Screening</text>
+			<text x="20" y="52" style="font-family: Helvetica; font-size: 8.6px;fill: rgb(29%,38%,35%); stroke:none;" transform="translate(0,104) scale(1,-1)">Guide or choose a file</text>
+			<text x="20" y="41" style="font-family: Helvetica; font-size: 8.6px;fill: rgb(29%,38%,35%); stroke:none;" transform="translate(0,82) scale(1,-1)">Consent stays on device</text>
+			<path d="M 157,59 L 165,59 Z" style="stroke: rgb(3%,34%,28%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="162 56, 165 59, 162 62" style="stroke: rgb(3%,34%,28%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,34%,28%); fill-rule: evenodd;"/>
+			<rect x="167" y="33" width="144" height="51" rx="5" ry="5" style="stroke: rgb(81%,87%,83%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="175" y="67" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(7%,16%,14%); stroke:none;" transform="translate(0,134) scale(1,-1)">Local analysis</text>
+			<text x="175" y="52" style="font-family: Helvetica; font-size: 8.6px;fill: rgb(29%,38%,35%); stroke:none;" transform="translate(0,104) scale(1,-1)">Hash, EXIF and signals</text>
+			<text x="175" y="41" style="font-family: Helvetica; font-size: 8.6px;fill: rgb(29%,38%,35%); stroke:none;" transform="translate(0,82) scale(1,-1)">Heatmap from pixel patterns</text>
+			<path d="M 312,59 L 320,59 Z" style="stroke: rgb(3%,34%,28%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="317 56, 320 59, 317 62" style="stroke: rgb(3%,34%,28%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,34%,28%); fill-rule: evenodd;"/>
+			<rect x="322" y="33" width="144" height="51" rx="5" ry="5" style="stroke: rgb(81%,87%,83%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="330" y="67" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(7%,16%,14%); stroke:none;" transform="translate(0,134) scale(1,-1)">Result and evidence</text>
+			<text x="330" y="52" style="font-family: Helvetica; font-size: 8.6px;fill: rgb(29%,38%,35%); stroke:none;" transform="translate(0,104) scale(1,-1)">Inconclusive result</text>
+			<text x="330" y="41" style="font-family: Helvetica; font-size: 8.6px;fill: rgb(29%,38%,35%); stroke:none;" transform="translate(0,82) scale(1,-1)">Optional PDF download</text>
+			<text x="12" y="15" style="font-family: Helvetica; font-size: 9.1px;fill: rgb(3%,34%,28%); stroke:none;" transform="translate(0,30) scale(1,-1)">The photo, its digest and the result stay on the device.</text>
+		</g>
+	</g>
+</svg>
