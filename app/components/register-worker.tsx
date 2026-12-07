@@ -1,0 +1,15 @@
+"use client";
+
+import { useEffect } from "react";
+
+export function RegisterWorker() {
+  useEffect(() => {
+    if (process.env.NODE_ENV === "production" && "serviceWorker" in navigator) {
+      navigator.serviceWorker.register("/sw.js").catch(() => {
+        // The placeholder remains available online if registration fails.
+      });
+    }
+  }, []);
+
+  return null;
+}

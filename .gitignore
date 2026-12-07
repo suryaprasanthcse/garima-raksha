@@ -11,7 +11,8 @@ kaggle.json
 # Datasets, weights and raw runs live outside git (see docs/MASTER_BLUEPRINT.md §5.2).
 data/
 runs/
-models/
+/models/*
+!/models/cards/
 *.pt
 *.pth
 *.pth.tar
@@ -38,6 +39,8 @@ __pycache__/
 build/
 dist/
 .venv/
+/.tool-cache/
+/reports/g0/kaggle-results.json
 venv/
 env/
 .python-version
