@@ -66,6 +66,8 @@ yarn-error.log*
 pnpm-debug.log*
 *.tsbuildinfo
 next-env.d.ts
+/app/test-results/
+/app/playwright-report/
 
 # --- Editors and OS -------------------------------------------------------
 .vscode/

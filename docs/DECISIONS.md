@@ -111,3 +111,12 @@ Entries D-002 to D-007 were made while writing the founding specifications. They
 - Q10 is answered. D-007 (synthetic people only on AIKosh) stands.
 - ORRERY_SPEC.md: any real-photo check is a demo sanity check of at most two images, not a measured evaluation set.
 
+---
+
+## D-009 — Submission prototype (M0-demo)
+
+- **Date:** 2026-12-08
+- **Status:** proposed
+- **Decision:** A prototype for the nomination uses classical image forensics only (error level analysis, noise residual, JPEG/EXIF metadata checks). It needs no dataset or training, is clearly labelled 'prototype, not calibrated, screening aid only', and always shows the inconclusive band unless a metadata finding is decisive. The trained detectors (D-FACE, D-EDIT) replace it after S2–S8 and G1.
+- **Placement:** The submission prototype runs entirely on the device. The browser reads the photo, computes the findings and SHA-256, and generates the PDF. The photo never leaves the phone. The prototype ships as a static Next.js export and leaves the FastAPI skeleton available for later work.
+

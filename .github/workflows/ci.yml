@@ -28,11 +28,13 @@ jobs:
           uv run --no-sync ruff check .
           uv run --no-sync ruff format --check .
           uv run --no-sync pytest
-      - name: App lint and build
+      - name: App lint, build and smoke test
         run: |
           npm --prefix app ci --no-audit --no-fund
           npm --prefix app run lint
           npm --prefix app run build
+          npm --prefix app exec -- playwright install --with-deps chromium
+          npm --prefix app test
       - name: Scan Git history for secrets
         run: |
           version=8.30.1
