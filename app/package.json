@@ -29,5 +29,6 @@
     "eslint": "9.39.5",
     "eslint-config-next": "16.5.1",
     "typescript": "^6"
-  }
+  },
+  "license": "Apache-2.0"
 }

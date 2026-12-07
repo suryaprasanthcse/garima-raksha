@@ -42,3 +42,9 @@ Regenerate the submission PDFs and architecture SVG with `uv run --with reportla
 - The final paragraph of [S1](reports/spikes/S1.md) still says Kaggle evidence is pending. Its status and T4 x2 table record the successful run, and [G0](reports/g0/G0.md) records the pass.
 - The submission prototype uses disclosure-based screening and provides guidance only on the intimate path. The full pipeline spec also describes a reduced kit for that path. D-009 records the browser-only placement for the nomination.
 - The government source confirms the national portal URL. A direct portal check was unavailable, and a direct Instagram grievance page required login. The guide uses the verified GAC officer directory.
+
+## Licence
+
+Copyright 2026 Surya Prasanth R.
+
+Licensed under the [Apache License, Version 2.0](LICENSE). Third-party components keep their own licences, and datasets used later in the project are governed by their own terms (see `docs/MASTER_BLUEPRINT.md` §8).
