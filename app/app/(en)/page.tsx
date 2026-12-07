@@ -1,6 +1,5 @@
-import { Placeholder } from "../../components/placeholder";
-import messages from "../../messages/en.json";
+import { Prototype } from "../../components/prototype";
 
 export default function EnglishPage() {
-  return <Placeholder lang="en" {...messages} />;
+  return <Prototype lang="en" />;
 }

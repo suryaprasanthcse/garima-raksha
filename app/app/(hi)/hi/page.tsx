@@ -1,6 +1,5 @@
-import { Placeholder } from "../../../components/placeholder";
-import messages from "../../../messages/hi.json";
+import { Prototype } from "../../../components/prototype";
 
 export default function HindiPage() {
-  return <Placeholder lang="hi" {...messages} />;
+  return <Prototype lang="hi" />;
 }
