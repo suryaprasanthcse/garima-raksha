@@ -118,10 +118,10 @@ export function paintMap(result: Analysis, includePhoto: boolean) {
   for (let index = 0; index < result.heat.length; index++) {
     const value = result.heat[index];
     const offset = index * 4;
-    colours.data[offset] = value > 128 ? 255 : 30;
-    colours.data[offset + 1] = value > 128 ? 181 : 206;
-    colours.data[offset + 2] = value > 128 ? 90 : 214;
-    colours.data[offset + 3] = Math.round(value * .86);
+    colours.data[offset] = value > 128 ? 255 : 16;
+    colours.data[offset + 1] = value > 128 ? 162 : 182;
+    colours.data[offset + 2] = value > 128 ? 32 : 221;
+    colours.data[offset + 3] = Math.min(224, Math.round(value * 1.08));
   }
   context.putImageData(colours, 0, 0);
   const rendered = canvas(width, height);

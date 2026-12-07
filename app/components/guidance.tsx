@@ -1,4 +1,4 @@
-import type { Locale } from "./site-header";
+import { messages, type Locale } from "./site-header";
 
 const verifiedOn = "2026-12-08";
 const pib = "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295500&lang=1&reg=1";
@@ -79,6 +79,7 @@ export function Guidance({ lang, mode = "all" }: { lang: Locale; mode?: Mode }) 
       <div className="intro">
         <h1 id="guidance-title" tabIndex={mode === "all" ? undefined : -1}>{copy.title}</h1>
         <p>{mode === "all" ? copy.intro : copy[mode]}</p>
+        <p className="disclaimer">{messages[lang].disclaimer}</p>
       </div>
       <div className="route-list">
         {routeSets[mode].map((key) => {

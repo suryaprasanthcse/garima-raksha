@@ -75,6 +75,14 @@ test("a synthetic JPEG stays on-device through the result and both PDF choices",
   expect(withPhoto.bytes.length).toBeGreaterThan(outline.bytes.length);
   expect(requests).toEqual([]);
   expect(await page.evaluate(() => localStorage.length + sessionStorage.length)).toBe(0);
+  const paths = await page.evaluate(async () => {
+    const entries = await Promise.all((await caches.keys()).map(async (key) => (await caches.open(key)).keys()));
+    return entries.flat().map((entry) => new URL(entry.url).pathname);
+  });
+  expect(paths.length).toBeGreaterThan(0);
+  expect(paths.every((path) => path.startsWith("/_next/static/") || [
+    "/", "/hi/", "/guidance/", "/hi/guidance/", "/manifest.webmanifest", "/icon-192.png", "/icon-512.png",
+  ].includes(path))).toBe(true);
 });
 
 test("the intimate and minor answers open guidance before a file can be selected", async ({ page }) => {
@@ -103,6 +111,19 @@ test("guidance opens in English and Hindi, including offline after first load", 
   await expect(page.locator("html")).toHaveAttribute("lang", "hi");
   await expect(page.getByRole("heading", { name: "शिकायत का मार्गदर्शन", exact: true })).toBeVisible();
   await capture(page, "05-guidance-hi.png");
+  await page.getByRole("link", { name: "गरिमा रक्षा", exact: true }).click();
+  await expect(page.getByRole("heading", { name: "फ़ोटो की जाँच करें", exact: true })).toBeVisible();
+  const fixture = await shapeFixture(page, "image/png");
+  await answer(page, "क्या आपकी उम्र 18 साल या उससे अधिक है?", "हाँ");
+  await answer(page, "क्या फ़ोटो में कोई 18 साल से कम उम्र का हो सकता है?", "नहीं");
+  await answer(page, "क्या यह निजी अंतरंग तस्वीर है?", "नहीं");
+  await page.getByRole("checkbox", { name: /सहमति/ }).check();
+  await page.locator("input[type=file]").setInputFiles(fixture);
+  await page.getByRole("button", { name: "इसी डिवाइस पर जाँच करें" }).click();
+  await expect(page.getByRole("heading", { name: "नतीजा अनिर्णायक" })).toBeVisible();
+  const pending = page.waitForEvent("download");
+  await page.getByRole("button", { name: "सबूत की PDF डाउनलोड करें" }).click();
+  expect((await pending).suggestedFilename()).toBe("garima-raksha-evidence.pdf");
 });
 
 for (const format of ["png", "webp"]) {

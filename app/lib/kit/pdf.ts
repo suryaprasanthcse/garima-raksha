@@ -105,31 +105,38 @@ export async function createEvidencePdf(result: Analysis, includePhoto: boolean,
   }
 
   newPage();
+  const copy = messages[lang];
+  const isHindi = lang === "hi";
   await line("GARIMA RAKSHA", 12, true);
-  await line(lang === "hi" ? messages.hi.evidence : "Evidence kit", 30, true);
-  await line("Prototype, not calibrated | Inconclusive (B3)", 12, true);
+  await line(copy.evidence, 30, true);
+  await line(`${copy.prototype} | ${copy.inconclusive} (B3)`, 12, true);
   await line(messages.en.disclaimer);
   await line(messages.hi.disclaimer);
   y -= 10;
-  await line(`Device time (UTC)  ${result.time}`);
-  await line(`Media  ${result.mime}  |  ${result.width} x ${result.height} px  |  ${result.size} bytes`);
-  await line(messages.en.fileHash, 11, true);
+  await line(`${isHindi ? "डिवाइस का समय" : "Device time"} (UTC)  ${result.time}`);
+  await line(`${isHindi ? "फ़ाइल" : "Media"}  ${result.mime}  |  ${result.width} x ${result.height} px  |  ${result.size} bytes`);
+  await line(copy.fileHash, 11, true);
   y -= 12;
   page!.drawText(result.checksum, { x: margin, y, size: 11, font: mono, color: ink });
   y -= 18;
 
   const map = await doc.embedPng(paintMap(result, includePhoto).toDataURL("image/png"));
   const display = map.scaleToFit(column, 216);
-  await line(includePhoto ? "Signal heatmap on photo" : "Signal heatmap on blank outline", 13, true);
+  await line(`${copy.heatmap} · ${includePhoto ? copy.overlay : copy.outline}`, 13, true);
   room(display.height);
   y -= display.height;
   page!.drawImage(map, { x: margin, y, ...display });
   y -= 9;
-  await line(messages[lang].mapHelp, 10);
+  await line(copy.mapHelp, 10);
   y -= 9;
-  await line(messages[lang].findings, 14, true);
+  await line(copy.findings, 14, true);
   for (const finding of summary.findings[lang]) await line(finding);
-  await line(messages[lang].metadataCaveat, 10);
+  await line(copy.metadataCaveat, 10);
+  y -= 10;
+  await line(isHindi ? "मूल फ़ाइल के SHA-256 से ऊपर दिया गया हैश मिलाएँ।" :
+    "Verify the hash against the original file.", 10, true);
+  await line("Windows: certutil -hashfile <file> SHA256", 10);
+  await line("Linux: sha256sum <file>    |    macOS: shasum -a 256 <file>", 10);
 
   for (const [index, sheet] of doc.getPages().entries()) {
     sheet.drawLine({ start: { x: margin, y: 55 }, end: { x: width - margin, y: 55 }, thickness: .7, color: muted });
