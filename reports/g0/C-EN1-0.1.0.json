@@ -1,9 +1,9 @@
 {
   "gate": "G0",
   "check": "C-EN1",
-  "status": "unmeasured",
-  "reason": "missing-input",
-  "commit": "68d9bf8f87026e60c3702ee71ca4c2f5616f1fc8",
+  "status": "pass",
+  "reason": null,
+  "commit": "77605a58d6ff822bde60eceb5723f4dc805aaf6d",
   "versions": {
     "release": "0.1.0",
     "python": "3.14.7",
@@ -23,7 +23,7 @@
   "compute": {
     "where": "local",
     "gpu": "NVIDIA GeForce GTX 1650",
-    "gpu_hours": 0.00156085
+    "gpu_hours": 0.00182561
   },
   "seed": 20261207,
   "metrics": {
@@ -71,29 +71,81 @@
           "output_on_cuda": true,
           "warmup_runs": 3,
           "timed_runs": 10,
-          "first_ms": 171.136,
-          "median_ms": 20.804,
-          "p95_ms": 20.838,
+          "first_ms": 344.792,
+          "median_ms": 20.714,
+          "p95_ms": 21.269,
           "peak_allocated_mib": 119.89,
           "peak_reserved_mib": 150.0,
-          "gpu_hours": 0.00156085
+          "gpu_hours": 0.00182561
         }
       }
     },
     "2. Kaggle CUDA": {
-      "status": "unmeasured",
-      "summary": "No readable Kaggle JSON was supplied.",
-      "reason": "missing-input",
-      "metrics": {},
-      "needed": "Run the S1 Kaggle notebook on a P100 or T4 x2 and paste its JSON result."
+      "status": "pass",
+      "summary": "Pasted notebook evidence records a pass on T4 x2.",
+      "reason": null,
+      "metrics": {
+        "runs": [
+          {
+            "status": "pass",
+            "measured_at_utc": "2026-12-07T20:01:23+00:00",
+            "versions": {
+              "python": "3.13.16",
+              "driver": "580.178.04",
+              "torch": "2.11.0+cu130",
+              "torchvision": "0.26.0+cu130",
+              "cuda": "13.0",
+              "cudnn": 92700
+            },
+            "gpu_count": 2,
+            "devices": [
+              {
+                "name": "Tesla T4",
+                "total_mib": 14911.69,
+                "compute_capability": "7.5"
+              },
+              {
+                "name": "Tesla T4",
+                "total_mib": 14911.69,
+                "compute_capability": "7.5"
+              }
+            ],
+            "first_ms": 6537.901,
+            "median_ms": 16.347,
+            "p95_ms": 18.047,
+            "peak_allocated_mib": 129.17,
+            "peak_reserved_mib": 152.0,
+            "gpu_hours": 0.00748971,
+            "disk": {
+              "/kaggle": {
+                "total_bytes": 8758385086464,
+                "used_bytes": 6060015734784,
+                "free_bytes": 2698352574464
+              },
+              "/kaggle/working": {
+                "total_bytes": 20957446144,
+                "used_bytes": 77824,
+                "free_bytes": 20940591104
+              },
+              "/tmp": {
+                "total_bytes": 8758385086464,
+                "used_bytes": 6060015734784,
+                "free_bytes": 2698352574464
+              }
+            },
+            "published_saved_output_gb": 20,
+            "accelerator": "T4 x2"
+          }
+        ]
+      }
     },
     "3. Storage": {
       "status": "pass",
       "summary": "The four D: folders exist and C: kept at least 15 GB free.",
       "reason": null,
       "metrics": {
-        "c_free_before_bytes": 29392429056,
-        "c_free_after_bytes": 29392257024,
+        "c_free_before_bytes": 52479803392,
+        "c_free_after_bytes": 52478021632,
         "d_folders": {
           "raw": {
             "exists": true,
@@ -137,9 +189,6 @@
     ]
   },
   "failures": [],
-  "started_at": "2026-12-07T15:45:29+00:00",
-  "finished_at": "2026-12-07T15:45:38+00:00",
-  "needed": [
-    "Run the S1 Kaggle notebook on a P100 or T4 x2 and paste its JSON result."
-  ]
+  "started_at": "2026-12-07T20:06:26+00:00",
+  "finished_at": "2026-12-07T20:06:37+00:00"
 }
