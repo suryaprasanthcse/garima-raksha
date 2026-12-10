@@ -4,6 +4,8 @@ An explainable system for screening suspected image manipulation and helping peo
 
 **IndiaAI Fellowship (UG), AY 2026–27** · Surya Prasanth R · Nandha Arts and Science College (Autonomous), Erode · Nomination prototype · 8 December 2026
 
+Prototype: https://garima-raksha.netlify.app · Source: https://github.com/suryaprasanthcse/garima-raksha
+
 ## Problem
 
 Someone who finds a suspected manipulated photo may need to decide where to report it, preserve a record, and understand what can be checked. Compression and missing context can make a photo difficult to assess. The project combines a cautious first check with reporting guidance in English and Hindi.

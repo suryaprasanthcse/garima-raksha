@@ -55,10 +55,15 @@ SUBTITLE = style("subtitle", 14.2, 17, colour=MUTED, after=11)
 BYLINE = style("byline", 10, 14, after=14)
 BODY = style("body", 10.7, 15.2, after=8)
 SECTION = style("section", 13.5, 17.5, bold=True, colour=GREEN, before=5, after=4)
-PROPOSAL_BODY = style("proposal", 10, 13.25, after=6)
+PROPOSAL_BODY = style("proposal", 10, 13.25, after=2.29)
 
 
 def formatted(text):
+    text = re.sub(
+        r"^(Prototype: )(https://\S+)( · Source: )(https://\S+)$",
+        r"\1[\2](\2)\3[\4](\4)",
+        text,
+    )
     text = escape(text.replace("–", "-").replace("—", "-"))
     text = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", text)
     text = re.sub(r"\*(.+?)\*", r"<i>\1</i>", text)

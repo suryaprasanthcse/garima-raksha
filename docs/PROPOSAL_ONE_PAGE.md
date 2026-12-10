@@ -1,6 +1,8 @@
 # Garima Raksha: An Explainable AI System to Detect Morphed Photos and Deepfakes and Help Victims Report Image-Based Abuse
 
-**Applicant:** Surya Prasanth R, final-year B.Sc. AI & ML, Nandha Arts and Science College (Autonomous), Erode · **Project guide:** [Name, Designation] · IndiaAI Fellowship (UG), AY 2026–27
+**Applicant:** Surya Prasanth R, final-year B.Sc. AI & ML, Nandha Arts and Science College (Autonomous), Erode · **Project guide:** Head of the Department, Department of Artificial Intelligence · IndiaAI Fellowship (UG), AY 2026–27
+
+Prototype: https://garima-raksha.netlify.app · Source: https://github.com/suryaprasanthcse/garima-raksha
 
 **Problem.** Morphed photos and deepfakes are used to harass and threaten people. India registered 86,420 cyber-crime cases in 2023 (NCRB); in November 2025 MeitY issued a procedure to curb non-consensual intimate imagery, including morphed images, and in February 2026 the IT Rules were amended to cover deepfakes. A person who finds a fake image of themselves still has to work out, often alone, whether it is fake, how to keep proof and where to report it. The best-known research datasets are built from YouTube and celebrity videos, while images in India often reach people through WhatsApp or Instagram, which can recompress them.
 
