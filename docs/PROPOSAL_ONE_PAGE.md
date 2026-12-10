@@ -1,6 +1,6 @@
 # Garima Raksha: An Explainable AI System to Detect Morphed Photos and Deepfakes and Help Victims Report Image-Based Abuse
 
-**Applicant:** Surya Prasanth R, final-year B.Sc. AI & ML, Nandha Arts and Science College (Autonomous), Erode · **Project guide:** Head of the Department, Department of Artificial Intelligence · IndiaAI Fellowship (UG), AY 2026–27
+**Applicant:** Surya Prasanth R, final-year B.Sc. AI & ML, Nandha Arts and Science College (Autonomous), Erode · **Project guide:** Dr. K. R. Ananth, M.C.A., M.Phil., Ph.D., Associate Professor and Head, Department of Artificial Intelligence · IndiaAI Fellowship (UG), AY 2026–27
 
 Prototype: https://garima-raksha.netlify.app · Source: https://github.com/suryaprasanthcse/garima-raksha
 
