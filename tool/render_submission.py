@@ -72,7 +72,9 @@ def formatted(text):
         label, url = match.groups()
         return f'<a href="{url}" color="#0a5849">{label}</a>' if url.startswith("https:") else label
 
-    return re.sub(r"\[([^\]]+)\]\(([^)]+)\)", link, text)
+    text = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", link, text)
+    # Put the source link on its own line under the prototype link.
+    return text.replace(" · Source: ", "<br/>Source: ")
 
 
 def diagram():

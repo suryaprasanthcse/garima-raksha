@@ -2,6 +2,10 @@
 
 This English and Hindi nomination prototype screens photos for unusual patterns and provides reporting guidance. It runs in the browser and produces an uncalibrated, inconclusive result. AI assistance was used to build and check the prototype.
 
+- **Live prototype:** [garima-raksha.netlify.app](https://garima-raksha.netlify.app)
+- **Source code:** [github.com/suryaprasanthcse/garima-raksha](https://github.com/suryaprasanthcse/garima-raksha)
+- **Project proposal:** [PROPOSAL_ONE_PAGE.pdf](docs/submission/PROPOSAL_ONE_PAGE.pdf) · **Project summary:** [PROJECT_SUMMARY.pdf](docs/submission/PROJECT_SUMMARY.pdf)
+
 ## Run the static prototype
 
 From the repository root with Node.js 24 and Python available:
@@ -38,7 +42,7 @@ Regenerate the submission PDFs and architecture SVG with `uv run --with reportla
 
 ## Spec notes for review
 
-- The proposal source still contains **[Name, Designation]** for the guide and describes video as part of the planned product. Blueprint Q20 limits the scope to images until M3.
+- The proposal describes video as part of the planned product. Blueprint Q20 limits the scope to images until M3.
 - The final paragraph of [S1](reports/spikes/S1.md) still says Kaggle evidence is pending. Its status and T4 x2 table record the successful run, and [G0](reports/g0/G0.md) records the pass.
 - The submission prototype uses disclosure-based screening and provides guidance only on the intimate path. The full pipeline spec also describes a reduced kit for that path. D-009 records the browser-only placement for the nomination.
 - The government source confirms the national portal URL. A direct portal check was unavailable, and a direct Instagram grievance page required login. The guide uses the verified GAC officer directory.
