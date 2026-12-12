@@ -8,7 +8,7 @@ This English and Hindi nomination prototype screens photos for unusual patterns 
 
 ## Run the static prototype
 
-From the repository root with Node.js 24 and Python available:
+To try the prototype without installing anything, open the [live prototype](https://garima-raksha.netlify.app). To run it on your own machine, use these commands from the repository root with Node.js 24 and Python available:
 
 ```powershell
 npm --prefix app ci --no-audit --no-fund
@@ -16,7 +16,7 @@ npm --prefix app run build
 npm --prefix app run preview
 ```
 
-Open [localhost:3000](http://127.0.0.1:3000/). On the built checkout, `npm --prefix app run preview` is the single start command. The static export is **`app/out/`**, ready to upload to a static host such as Netlify. Serve the site over HTTPS for Web Crypto and PWA installation outside localhost.
+While the preview runs, open `http://127.0.0.1:3000/` in a browser on the same machine. On the built checkout, `npm --prefix app run preview` is the single start command. The static export is **`app/out/`**, ready to upload to a static host such as Netlify. Serve the site over HTTPS for Web Crypto and PWA installation outside localhost.
 
 Generate the demo’s geometric JPEG with `npm --prefix app run demo:fixture`. This creates `tmp_uploads/synthetic-shapes.jpg` in a Git-ignored directory. Use the installed Edge on Windows or install Playwright Chromium on another platform. See the [walkthrough](docs/submission/DEMO_SCRIPT.md) and [submission PDF](docs/submission/PROJECT_SUMMARY.pdf).
 
